@@ -1,0 +1,182 @@
+{
+  "nav": {
+    "home": "Home",
+    "diseaseDetection": "Disease Detection",
+    "expertAdvice": "Expert Advice",
+    "farmerContribution": "Farmer Contribution",
+    "farmAssistant": "Farm Assistant",
+    "buyMedicine": "Buy Medicine",
+    "about": "About",
+    "language": "Language"
+  },
+  "home": {
+    "title": "Plant Disease Detection",
+    "subtitle": "AI-Powered Plant Disease Detection and Expert Advice",
+    "welcome_title": "Smart Crop Protection for Every Farm",
+    "welcome_description": "Farm Health combines plant disease detection, expert guidance, and a trusted crop care marketplace to help farmers make confident decisions.",
+    "get_started": "Get Started",
+    "learn_more": "Learn More",
+    "ready_to_start": "Ready to protect your harvest today?",
+    "our_features": "What We Offer",
+    "disease_detection": "Disease Detection",
+    "expert_advice": "Expert Advice",
+    "farmer_contribution": "Farmer Contribution",
+    "buy_medicine": "Buy Medicine",
+    "disease_detection_desc": "Detect crop diseases quickly using image analysis and targeted recommendations.",
+    "expert_advice_desc": "Receive tailored farming advice from agronomy specialists to improve crop health.",
+    "farmer_contribution_desc": "Share insights, field observations, and success stories with other farmers.",
+    "buy_medicine_desc": "Browse verified crop care products and buy the right solution for your farm."
+  },
+  "buyMedicine": {
+    "title": "Buy Medicine",
+    "search_placeholder": "Search for medicines, nutrients, or crop care products",
+    "add_to_cart": "Add to Cart",
+    "features": {
+      "free_shipping": "Free shipping on verified orders",
+      "authentic_products": "Authentic crop protection products",
+      "expert_support": "Expert support for every purchase"
+    },
+    "categories": {
+      "title": "Filter by category",
+      "all": "All",
+      "fungicide": "Fungicide",
+      "pesticide": "Pesticide",
+      "growth_enhancer": "Growth Enhancer",
+      "nutrient": "Nutrient",
+      "organic": "Organic",
+      "herbicide": "Herbicide",
+      "insecticide": "Insecticide",
+      "biological": "Biological",
+      "soil_treatment": "Soil Treatment"
+    }
+  },
+  "diseaseDetection": {
+    "title": "Plant Disease Detection",
+    "description": "Upload a plant image to detect diseases",
+    "uploadButton": "Select Image",
+    "uploadImage": "Upload Plant Image",
+    "dragDrop": "Drag and drop an image here, or click to select",
+    "selectedImage": "Selected Image",
+    "analyze": "Analyze",
+    "result": "Analysis Result",
+    "disease": "Disease",
+    "confidence": "Confidence",
+    "description": "Description",
+    "treatment": "Treatment",
+    "error": {
+      "noImage": "Please select an image first",
+      "uploadFailed": "Failed to upload image",
+      "analysisFailed": "Failed to analyze image"
+    }
+  },
+  "expertAdvice": {
+    "title": "Expert Farming Advice",
+    "form": {
+      "cropType": "Crop Type",
+      "soilType": "Soil Type",
+      "location": "Location",
+      "language": "Language",
+      "submit": "Get Advice"
+    },
+    "result": {
+      "title": "Expert Advice",
+      "weather": "Weather Information",
+      "advice": "Farming Advice",
+      "temperature": "Temperature",
+      "humidity": "Humidity",
+      "wind_speed": "Wind Speed",
+      "conditions": "Conditions"
+    },
+    "error": {
+      "submitFailed": "Failed to get advice",
+      "invalidInput": "Please fill in all required fields"
+    },
+    "generatingAdvice": "Generating advice...",
+    "success_message": "Advice generated successfully!"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "success": "Success",
+    "cancel": "Cancel"
+  },
+  "about": {
+    "title": "About Farm Health",
+    "description": "Farm Health is a modern agriculture platform designed to help farmers diagnose plant diseases, receive expert guidance, and buy trusted crop protection products with confidence.",
+    "mission": "Our Mission",
+    "mission_text": "We empower farmers with AI-driven plant health diagnostics, real-time weather insights, and practical crop care recommendations.",
+    "mission_text_2": "Our goal is to make sustainable farming easier by connecting growers to reliable tools, trusted products, and expert agronomy support.",
+    "vision": "Why Farmers Trust Farm Health",
+    "values": {
+      "ai_title": "AI-Driven Diagnostics",
+      "ai_desc": "Fast, accurate disease detection so farmers can act before crop issues spread.",
+      "expertise_title": "Trusted Agronomy Advice",
+      "expertise_desc": "Personalized recommendations backed by agriculture experts and local field data.",
+      "trust_title": "Reliable Marketplace",
+      "trust_desc": "Verified crop care products selected for safety, performance, and sustainability."
+    },
+    "metrics": {
+      "header": "Impact at a glance",
+      "subheader": "Supporting farmers with intelligent diagnostics, clear recommendations, and products they trust.",
+      "farmers_helped": "12,000+",
+      "farmers_helped_label": "Farmers helped",
+      "diseases_detected": "28,000+",
+      "diseases_detected_label": "Diseases detected",
+      "products_sourced": "1,500+",
+      "products_sourced_label": "Trusted products sourced",
+      "features": {
+        "ai": "AI-powered crop diagnostics",
+        "ai_desc": "Detect plant health issues with fast, accurate image analysis.",
+        "support": "Expert agronomy support",
+        "support_desc": "Receive practical guidance from farming specialists.",
+        "marketplace": "Trusted product sourcing",
+        "marketplace_desc": "Buy verified crop care products from a curated marketplace."
+      }
+    },
+    "team_transition": "Why our team matters",
+    "team_header": "Meet Our Grower-Focused Team",
+    "team_subtitle": "A dedicated team of agriculture specialists, product innovators, and community advocates working together to support farmers.",
+    "team": {
+      "member1": {
+        "name": "Dr. Priya Sharma",
+        "role": "Lead Agronomist",
+        "bio": "Develops crop diagnosis models and translates field data into actionable recommendations."
+      },
+      "member2": {
+        "name": "Rohan Singh",
+        "role": "Product Lead",
+        "bio": "Builds intuitive farmer experiences while ensuring the platform is fast, reliable, and practical."
+      },
+      "member3": {
+        "name": "Meera Patel",
+        "role": "Farmer Community Manager",
+        "bio": "Connects growers with localized guidance and brings real farming feedback into every product update."
+      }
+    },
+    "testimonials": {
+      "header": "Trusted by Farmers Across Regions",
+      "subheader": "Hear from growers who rely on Farm Health to protect their yield and manage crop risks.",
+      "customer1": {
+        "quote": "Using Farm Health helped me catch fungal disease early and saved a large portion of my wheat harvest.",
+        "name": "Ramesh Kumar",
+        "role": "Wheat Farmer, Punjab"
+      },
+      "customer2": {
+        "quote": "The product recommendations are spot on, and the expert advice feels tailored to our fields.",
+        "name": "Sita Rani",
+        "role": "Vegetable Grower, Maharashtra"
+      }
+    }
+  },
+  "footer": {
+    "app_name": "Farm Health",
+    "description": "AI-powered plant disease detection and expert farming advice platform to help farmers protect their crops.",
+    "quickLinks": "Quick Links",
+    "contact": "Contact Info",
+    "newsletter": "Newsletter",
+    "newsletter_desc": "Subscribe to our newsletter for the latest farming tips and disease updates.",
+    "subscribe": "Subscribe",
+    "rights": "All rights reserved."
+  }
+} 

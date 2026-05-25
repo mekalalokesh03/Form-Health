@@ -1,0 +1,30 @@
+# Node dependencies
+node_modules/
+frontend/node_modules/
+
+# Python environments and caches
+.venv/
+tf-env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment and log files
+.env
+*.log
+flask_app.log
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Runtime uploads and instance data
+backend/uploads/
+backend/instance/
+
+# Misc
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
