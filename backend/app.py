@@ -23,10 +23,10 @@ import traceback
 from werkzeug.utils import secure_filename
 from werkzeug.security import generate_password_hash, check_password_hash
 
-# Configure TensorFlow for better performance
+# Configure TensorFlow for better performance under constrained server memory
 try:
-    tf.config.threading.set_intra_op_parallelism_threads(4)
-    tf.config.threading.set_inter_op_parallelism_threads(4)
+    tf.config.threading.set_intra_op_parallelism_threads(1)
+    tf.config.threading.set_inter_op_parallelism_threads(1)
     tf.config.set_soft_device_placement(True)
 except:
     pass
@@ -47,8 +47,15 @@ print("Starting application...")
 # Initialize Flask app
 app = Flask(__name__)
 
-# Database Configuration
-app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///farm_health.db'
+# Database Configuration (supports PostgreSQL on Render, falls back to SQLite locally)
+database_url = os.getenv('DATABASE_URL')
+if database_url:
+    if database_url.startswith("postgres://"):
+        database_url = database_url.replace("postgres://", "postgresql://", 1)
+    app.config['SQLALCHEMY_DATABASE_URI'] = database_url
+else:
+    app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///farm_health.db'
+
 app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
 db = SQLAlchemy(app)
 
@@ -139,6 +146,16 @@ ALLOWED_ORIGINS = [
     "http://127.0.0.1:3000",
     "http://127.0.0.1:8000",
 ]
+
+# Read deployed frontend URL from environment variable for Render production support
+frontend_url = os.getenv('FRONTEND_URL')
+if frontend_url:
+    if frontend_url.endswith('/'):
+        frontend_url = frontend_url.rstrip('/')
+    ALLOWED_ORIGINS.append(frontend_url)
+    if not frontend_url.startswith('http://') and not frontend_url.startswith('https://'):
+        ALLOWED_ORIGINS.append(f"https://{frontend_url}")
+        ALLOWED_ORIGINS.append(f"http://{frontend_url}")
 
 CORS(app, resources={
     r"/api/*": {
